@@ -6,6 +6,7 @@ air = "1.63.4"
 node = "25.2.1"
 gitleaks = "8.30.0"
 python = "3.14.7"
+buf = "latest"
 
 [settings]
 auto-install = true
@@ -16,3 +17,4 @@ telemetry = false
 flutter = "github://KonstantinKai/proto-flutter-plugin"
 act = "https://raw.githubusercontent.com/theomessin/proto-toml-plugins/master/act.toml"
 air = "https://raw.githubusercontent.com/jamesukiyo/proto-plugins/master/air.toml"
+buf = "https://raw.githubusercontent.com/stk0vrfl0w/proto-toml-plugins/main/plugins/buf.toml"
